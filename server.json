@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lavrox/exchangerates-mcp",
+  "title": "exchangerates.dev MCP Server",
+  "description": "Currency exchange rates and crypto prices for AI agents via the exchangerates.dev API.",
+  "websiteUrl": "https://exchangerates.dev",
+  "repository": {
+    "url": "https://github.com/lavrox/exchangerates-mcp",
+    "source": "github",
+    "id": "1486580998"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@exchangerates/mcp-server",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "EXCHANGERATES_API_KEY",
+          "description": "Your exchangerates.dev API key (free plan at https://exchangerates.dev/free-plan). Calls count against the key's plan limits.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.exchangerates.dev/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Your exchangerates.dev API key. Authorization: Bearer <key> is also accepted. No key, no service.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+// Hosted exchangerates.dev MCP server. Deployed by .github/workflows/deploy.yml on merge to main.
+// The first deploy creates the Worker AND attaches the custom domain mcp.exchangerates.dev
+// (Cloudflare creates the DNS record and certificate itself).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "exchangerates-mcp",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  // Workers Logs on: our own console.log lines only, see logRequest() in src/worker.ts
+  // (no headers, no key, no tool arguments). Cloudflare's automatic per-request invocation
+  // logs stay OFF because the user's key travels in a request header.
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": { "invocation_logs": false },
+    // Traces would record upstream URLs, which hold the currencies, dates and amounts asked for.
+    "traces": { "enabled": false }
+  },
+  // Custom domain: needs the deploy token to have Zone > Workers Routes > Edit on exchangerates.dev.
+  "routes": [{ "pattern": "mcp.exchangerates.dev", "custom_domain": true }]
+  // No secrets: each user's own key arrives per request in a header.
+}
