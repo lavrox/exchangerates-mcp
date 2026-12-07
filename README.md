@@ -36,7 +36,7 @@ Plus `list_assets`: every supported asset in one call.
 
 Nothing to install. The server uses Streamable HTTP. Send your key in a header on every request, either `X-API-Key: YOUR_KEY` or `Authorization: Bearer YOUR_KEY`. Without a key it returns `401`. A key in the URL is refused.
 
-**Claude (claude.ai):** add a custom connector with the URL above. If the dialog offers **API key**, choose it and send your key as `x-api-key` or **Authorization: Bearer**. If it doesn't, choose **No sign-in** and add a request header named `x-api-key` ([Claude's instructions](https://claude.com/docs/connectors/custom/remote-mcp)). On Team and Enterprise plans, everyone who uses the connector shares that key.
+**Claude (claude.ai):** add a custom connector with the URL above (on Team and Enterprise plans an Owner does this, in Organization settings > Connectors). Choose **API key**, even if another option is marked Detected, and send your key as `x-api-key` or **Authorization: Bearer**. If there is no **API key** option, choose **No sign-in** and add a request header named `x-api-key` (open **Advanced** if you don't see **Request headers**). Select **Add**, then **Connect** if it shows ([Claude's instructions](https://claude.com/docs/connectors/custom/remote-mcp)). On Team and Enterprise plans, everyone who uses the connector shares that key.
 
 **Claude Code:**
 
