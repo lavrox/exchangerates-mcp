@@ -1,0 +1,56 @@
+{
+  "name": "@exchangerates/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices in Claude, Cursor, VS Code and other AI agents.",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "io.github.lavrox/exchangerates-mcp",
+  "bin": {
+    "exchangerates-mcp": "dist/stdio.js"
+  },
+  "main": "dist/server.js",
+  "files": [
+    "dist/api.js",
+    "dist/api.d.ts",
+    "dist/server.js",
+    "dist/server.d.ts",
+    "dist/stdio.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run typecheck && npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.worker.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "test:workerd": "npm run build && node test/workerd-smoke.mjs",
+    "test:live": "npm run build && node test/live.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "exchange-rates",
+    "currency",
+    "currency-conversion",
+    "forex",
+    "crypto-prices"
+  ],
+  "homepage": "https://exchangerates.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavrox/exchangerates-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261123.1",
+    "@types/node": "^22.20.5",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.166.0"
+  }
+}

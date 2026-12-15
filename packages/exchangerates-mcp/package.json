@@ -1,0 +1,27 @@
+{
+  "name": "exchangerates-mcp",
+  "version": "0.1.0",
+  "description": "Alias for @exchangerates/mcp-server, the official MCP server for the exchangerates.dev API. Install @exchangerates/mcp-server instead.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "exchangerates-mcp": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "model-context-protocol", "exchange-rates", "currency", "crypto-prices"],
+  "homepage": "https://exchangerates.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lavrox/exchangerates-mcp.git",
+    "directory": "packages/exchangerates-mcp"
+  },
+  "dependencies": {
+    "@exchangerates/mcp-server": "0.1.0"
+  }
+}
