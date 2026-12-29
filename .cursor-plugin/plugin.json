@@ -1,0 +1,42 @@
+{
+  "name": "exchangerates-dev",
+  "displayName": "exchangerates.dev Exchange Rates API",
+  "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices for AI agents.",
+  "version": "0.1.1",
+  "author": {
+    "name": "exchangerates.dev"
+  },
+  "publisher": "exchangerates.dev",
+  "homepage": "https://exchangerates.dev",
+  "repository": "https://github.com/lavrox/exchangerates-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "exchange-rates",
+    "currency",
+    "forex",
+    "crypto",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "exchange-rates",
+    "currency",
+    "forex",
+    "crypto",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "EXCHANGERATES_API_KEY": {
+        "type": "string",
+        "description": "Your exchangerates.dev API key."
+      }
+    },
+    "required": [
+      "EXCHANGERATES_API_KEY"
+    ]
+  }
+}

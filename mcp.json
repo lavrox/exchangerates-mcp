@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "exchangerates": {
+      "type": "http",
+      "url": "https://mcp.exchangerates.dev/mcp",
+      "headers": {
+        "X-API-Key": "${EXCHANGERATES_API_KEY}"
+      }
+    }
+  }
+}
