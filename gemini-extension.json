@@ -1,0 +1,21 @@
+{
+  "name": "exchangerates",
+  "version": "0.1.1",
+  "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices for AI agents.",
+  "mcpServers": {
+    "exchangerates": {
+      "httpUrl": "https://mcp.exchangerates.dev/mcp",
+      "headers": {
+        "X-API-Key": "$EXCHANGERATES_API_KEY"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "exchangerates.dev API key",
+      "description": "Your exchangerates.dev API key (https://exchangerates.dev/free-plan).",
+      "envVar": "EXCHANGERATES_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

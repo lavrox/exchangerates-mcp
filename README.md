@@ -44,6 +44,18 @@ Nothing to install. The server uses Streamable HTTP. Send your key in a header o
 claude mcp add --transport http exchangerates https://mcp.exchangerates.dev/mcp --header "X-API-Key: YOUR_KEY"
 ```
 
+Or install it as a plugin from this repository (Claude Code asks for your key once and keeps it in its credential store):
+
+```
+/plugin install exchangerates --marketplace lavrox/exchangerates-mcp
+```
+
+**Gemini CLI** (extension; it asks for your key and keeps it in the system keychain):
+
+```bash
+gemini extensions install https://github.com/lavrox/exchangerates-mcp
+```
+
 **Cursor** (`~/.cursor/mcp.json`):
 
 ```json
