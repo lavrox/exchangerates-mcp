@@ -63,6 +63,39 @@ claude mcp add --transport http exchangerates https://mcp.exchangerates.dev/mcp 
 }
 ```
 
+**Zed:** add the hosted server to Zed's `settings.json` (open it with `zed: open settings`). The `headers` entry sends your key on every request:
+
+```json
+{
+  "context_servers": {
+    "exchangerates": {
+      "url": "https://mcp.exchangerates.dev/mcp",
+      "headers": { "X-API-Key": "YOUR_KEY" }
+    }
+  }
+}
+```
+
+You can also use Settings > AI > MCP Servers > Add Server > Add Remote Server. Zed lists the server's tools in the Agent panel once it connects. Zed's own extension list no longer takes new MCP servers (it points to the official MCP registry, where this server is listed), so this settings entry is the way to add it.
+
+**goose:** [Install in goose Desktop](goose://extension?type=streamable_http&url=https%3A%2F%2Fmcp.exchangerates.dev%2Fmcp&id=exchangerates&name=exchangerates.dev&description=Currency%20exchange%20rates%2C%20conversion%20and%20history&header=X-API-Key%3DYOUR_KEY)
+
+The link adds the hosted server with a placeholder key (GitHub may not make a `goose://` link clickable; paste it into your browser's address bar instead); replace `YOUR_KEY` with yours in the extension's request headers. Or add it by hand to `~/.config/goose/config.yaml`:
+
+```yaml
+extensions:
+  exchangerates:
+    name: exchangerates.dev
+    type: streamable_http
+    uri: https://mcp.exchangerates.dev/mcp
+    headers:
+      X-API-Key: YOUR_KEY
+    enabled: true
+    timeout: 300
+```
+
+Both snippets follow the Zed and goose documentation; they have not been run inside those apps. The server itself was checked with the same URL and header: it answers the MCP handshake and lists its tools, and without the header it returns `401`.
+
 **ChatGPT** isn't supported yet: its custom servers sign in with OAuth, which this server doesn't offer.
 
 ## Local setup (runs on your machine)
