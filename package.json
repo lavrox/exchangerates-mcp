@@ -1,6 +1,6 @@
 {
   "name": "@exchangerates/mcp-server",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices in Claude, Cursor, VS Code and other AI agents.",
   "license": "MIT",
   "type": "module",

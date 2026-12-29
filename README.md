@@ -69,14 +69,30 @@ claude mcp add --transport http exchangerates https://mcp.exchangerates.dev/mcp 
 
 The local server reads your key from the `EXCHANGERATES_API_KEY` environment variable. Node.js 18 or later is required.
 
-**The npm package is not published yet.** Until this README says it is, don't install a package with this name from npm. Run it from source:
+The npm package is [`@exchangerates/mcp-server`](https://www.npmjs.com/package/@exchangerates/mcp-server). Add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "exchangerates": {
+      "command": "npx",
+      "args": ["-y", "@exchangerates/mcp-server"],
+      "env": { "EXCHANGERATES_API_KEY": "YOUR_KEY" }
+    }
+  }
+}
+```
+
+### Run from source
+
+You can also build the server yourself:
 
 ```bash
 git clone https://github.com/lavrox/exchangerates-mcp
 cd exchangerates-mcp && npm install && npm run build
 ```
 
-Then add it to your MCP client:
+Then point your MCP client at the built file:
 
 ```json
 {

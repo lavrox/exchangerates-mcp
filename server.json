@@ -9,7 +9,27 @@
     "source": "github",
     "id": "1486580998"
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@exchangerates/mcp-server",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "EXCHANGERATES_API_KEY",
+          "description": "Your exchangerates.dev API key. Requests count against the key's plan quota.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
