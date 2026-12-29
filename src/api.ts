@@ -8,7 +8,7 @@
  */
 
 export const DEFAULT_API_BASE = "https://api.exchangerates.dev";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 export const USER_AGENT = `exchangerates-mcp/${VERSION} (+https://github.com/lavrox/exchangerates-mcp)`;
 
 export interface ClientOptions {

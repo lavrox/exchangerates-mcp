@@ -1,6 +1,6 @@
 {
   "name": "exchangerates-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Alias for @exchangerates/mcp-server, the official MCP server for the exchangerates.dev API. Install @exchangerates/mcp-server instead.",
   "license": "MIT",
   "type": "module",
@@ -22,6 +22,6 @@
     "directory": "packages/exchangerates-mcp"
   },
   "dependencies": {
-    "@exchangerates/mcp-server": "0.1.0"
+    "@exchangerates/mcp-server": "0.1.1"
   }
 }
