@@ -70,17 +70,21 @@ claude mcp add --transport http exchangerates https://mcp.exchangerates.dev/mcp 
   "context_servers": {
     "exchangerates": {
       "url": "https://mcp.exchangerates.dev/mcp",
-      "headers": { "X-API-Key": "YOUR_KEY" }
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
     }
   }
 }
 ```
 
-You can also use Settings > AI > MCP Servers > Add Server > Add Remote Server. Zed lists the server's tools in the Agent panel once it connects. Zed's own extension list no longer takes new MCP servers (it points to the official MCP registry, where this server is listed), so this settings entry is the way to add it.
+You can also use Settings > AI > MCP Servers > Add Server > Add Remote Server. Zed lists the server's tools in the Agent panel once it connects. Zed's own extension list is not taking new MCP servers at the moment (it points to the official MCP registry, where this server is listed), so this settings entry is the way to add it.
 
-**goose:** [Install in goose Desktop](goose://extension?type=streamable_http&url=https%3A%2F%2Fmcp.exchangerates.dev%2Fmcp&id=exchangerates&name=exchangerates.dev&description=Currency%20exchange%20rates%2C%20conversion%20and%20history&header=X-API-Key%3DYOUR_KEY)
+**goose:** open this address in your browser to add the hosted server in goose Desktop:
 
-The link adds the hosted server with a placeholder key (GitHub may not make a `goose://` link clickable; paste it into your browser's address bar instead); replace `YOUR_KEY` with yours in the extension's request headers. Or add it by hand to `~/.config/goose/config.yaml`:
+```
+goose://extension?type=streamable_http&url=https%3A%2F%2Fmcp.exchangerates.dev%2Fmcp&id=exchangerates&name=exchangerates.dev&description=Currency%20exchange%20rates%2C%20conversion%20and%20history&header=X-API-Key%3DYOUR_KEY
+```
+
+It carries a placeholder key: replace `YOUR_KEY` with yours in the extension's request headers. Or add it by hand to `~/.config/goose/config.yaml`:
 
 ```yaml
 extensions:
