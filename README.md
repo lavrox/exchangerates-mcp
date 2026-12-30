@@ -56,6 +56,12 @@ Or install it as a plugin from this repository (Claude Code asks for your key on
 gemini extensions install https://github.com/lavrox/exchangerates-mcp
 ```
 
+**Antigravity** (plugin; it asks for your key in its setup dialog):
+
+```bash
+agy plugin install https://github.com/lavrox/exchangerates-mcp
+```
+
 **Cursor** (`~/.cursor/mcp.json`):
 
 ```json
