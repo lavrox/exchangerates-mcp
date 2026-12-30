@@ -1,0 +1,9 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "exchangerates.dev Exchange Rates API MCP Server",
+  "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices for AI agents. Tools for latest, live (delayed 5 seconds), historical, time-series, fluctuation and conversion data, each returning the API's JSON. Runs hosted at https://mcp.exchangerates.dev/mcp (API key in the X-API-Key header) or locally from npm.",
+  "excludeFolders": [
+    "packages",
+    "test"
+  ]
+}
