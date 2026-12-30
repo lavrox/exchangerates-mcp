@@ -6,7 +6,7 @@
   "description": "Currency exchange rates, conversions and history for your agent, from the exchangerates.dev API.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "How much is 250 USD in EUR, and which day is that rate from?",
+    "How much is 250 USD in EUR? Include the as_of date.",
     "Convert 1,000 AUD to USD, GBP and JPY",
     "Show the USD to EUR rate for each day of last week"
   ],
