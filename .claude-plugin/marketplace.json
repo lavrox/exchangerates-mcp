@@ -1,0 +1,25 @@
+{
+  "name": "exchangerates",
+  "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices for AI agents.",
+  "owner": {
+    "name": "exchangerates.dev",
+    "url": "https://exchangerates.dev"
+  },
+  "plugins": [
+    {
+      "name": "exchangerates",
+      "source": "./",
+      "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices for AI agents.",
+      "version": "0.1.1",
+      "homepage": "https://exchangerates.dev",
+      "license": "MIT",
+      "keywords": [
+        "exchange-rates",
+        "currency",
+        "forex",
+        "crypto",
+        "mcp"
+      ]
+    }
+  ]
+}

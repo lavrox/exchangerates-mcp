@@ -1,0 +1,142 @@
+{
+  "manifest_version": "0.3",
+  "name": "exchangerates-mcp",
+  "display_name": "exchangerates.dev Exchange Rates API",
+  "version": "0.1.1",
+  "description": "MCP server for the exchangerates.dev API: currency exchange rates and crypto prices for AI agents.",
+  "long_description": "Get currency exchange rates and crypto prices from the exchangerates.dev API in your AI assistant: latest, live (delayed 5 seconds), historical, time-series and fluctuation values, and conversions. Rates are reference values, not a quote anyone has offered to trade at. Each successful call counts as one request on your exchangerates.dev plan.",
+  "author": {
+    "name": "exchangerates.dev",
+    "url": "https://exchangerates.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lavrox/exchangerates-mcp.git"
+  },
+  "homepage": "https://exchangerates.dev",
+  "documentation": "https://exchangerates.dev",
+  "support": "https://github.com/lavrox/exchangerates-mcp/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "node_modules/@exchangerates/mcp-server/dist/stdio.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/node_modules/@exchangerates/mcp-server/dist/stdio.js"
+      ],
+      "env": {
+        "EXCHANGERATES_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "list_assets",
+      "description": "Every supported asset in one call."
+    },
+    {
+      "name": "list_currencies",
+      "description": "Supported currency codes (no prices)."
+    },
+    {
+      "name": "get_latest_rates",
+      "description": "Latest stored values for one base or quote."
+    },
+    {
+      "name": "get_live_rates",
+      "description": "Live values, delayed 5 seconds."
+    },
+    {
+      "name": "get_pair_rate",
+      "description": "One currency pair."
+    },
+    {
+      "name": "get_historical_rates",
+      "description": "Rates on a past date."
+    },
+    {
+      "name": "get_rate_timeseries",
+      "description": "Daily values over up to 366 days."
+    },
+    {
+      "name": "get_rate_fluctuation",
+      "description": "Change between two dates."
+    },
+    {
+      "name": "convert_currency",
+      "description": "Convert one amount."
+    },
+    {
+      "name": "convert_currency_bulk",
+      "description": "1 to 100 conversions in one call."
+    },
+    {
+      "name": "list_crypto_assets",
+      "description": "Supported crypto assets (no prices)."
+    },
+    {
+      "name": "get_latest_crypto_prices",
+      "description": "Latest stored crypto prices."
+    },
+    {
+      "name": "get_live_crypto_prices",
+      "description": "Live crypto prices, delayed 5 seconds."
+    },
+    {
+      "name": "get_crypto_pair",
+      "description": "One crypto pair."
+    },
+    {
+      "name": "get_historical_crypto_price",
+      "description": "Crypto price on a past date."
+    },
+    {
+      "name": "get_crypto_timeseries",
+      "description": "Daily crypto values over up to 366 days."
+    },
+    {
+      "name": "get_crypto_fluctuation",
+      "description": "Crypto change between two dates."
+    },
+    {
+      "name": "convert_crypto",
+      "description": "Convert one crypto amount."
+    },
+    {
+      "name": "convert_crypto_bulk",
+      "description": "1 to 100 crypto conversions in one call."
+    }
+  ],
+  "tools_generated": false,
+  "keywords": [
+    "exchange-rates",
+    "currency",
+    "forex",
+    "crypto",
+    "mcp"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "exchangerates.dev API key",
+      "description": "Your exchangerates.dev API key (https://exchangerates.dev/free-plan).",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "privacy_policies": [
+    "https://lavrox.com/legal/privacy-policy"
+  ]
+}
