@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "exchangerates": {
+      "url": "https://mcp.exchangerates.dev/mcp",
+      "headers": {
+        "X-API-Key": "${EXCHANGERATES_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "EXCHANGERATES_API_KEY",
+          "title": "exchangerates.dev API key",
+          "description": "Your exchangerates.dev API key. A free plan key works.",
+          "link": "https://exchangerates.dev/free-plan"
+        }
+      ]
+    }
+  }
+}

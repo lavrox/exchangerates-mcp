@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "exchangerates",
+  "displayName": "exchangerates.dev",
+  "version": "0.1.1",
+  "description": "Currency exchange rates, conversions and history for your agent, from the exchangerates.dev API.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "How much is 250 USD in EUR, and which day is that rate from?",
+    "Convert 1,000 AUD to USD, GBP and JPY",
+    "Show the USD to EUR rate for each day of last week"
+  ],
+  "author": {
+    "name": "exchangerates.dev",
+    "url": "https://exchangerates.dev"
+  },
+  "homepage": "https://exchangerates.dev",
+  "repository": "https://github.com/lavrox/exchangerates-mcp",
+  "license": "MIT",
+  "keywords": [
+    "exchange-rates",
+    "currency",
+    "forex",
+    "crypto",
+    "mcp"
+  ]
+}
