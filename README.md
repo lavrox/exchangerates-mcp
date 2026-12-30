@@ -50,6 +50,8 @@ claude mcp add --transport http exchangerates https://mcp.exchangerates.dev/mcp 
 { "mcpServers": { "exchangerates": { "url": "https://mcp.exchangerates.dev/mcp", "headers": { "X-API-Key": "YOUR_KEY" } } } }
 ```
 
+The repository is also a Cursor plugin: `.cursor-plugin/plugin.json` and `mcp.json` point at the hosted server at `https://mcp.exchangerates.dev/mcp` and ask for your API key once, which is sent in the `X-API-Key` header. `.mcp.json` is the same hosted setup for tools that read that file, with the key taken from the `EXCHANGERATES_API_KEY` environment variable.
+
 **VS Code** (`.vscode/mcp.json`; it asks for the key once and stores it):
 
 ```json
