@@ -101,10 +101,10 @@ You can also use Settings > AI > MCP Servers > Add Server > Add Remote Server. Z
 **goose:** open this address in your browser to add the hosted server in goose Desktop:
 
 ```
-goose://extension?type=streamable_http&url=https%3A%2F%2Fmcp.exchangerates.dev%2Fmcp&id=exchangerates&name=exchangerates.dev&description=Currency%20exchange%20rates%2C%20conversion%20and%20history&header=X-API-Key%3DYOUR_KEY
+goose://extension?type=streamable_http&url=https%3A%2F%2Fmcp.exchangerates.dev%2Fmcp&id=exchangerates&name=exchangerates.dev&description=Currency%20exchange%20rates%2C%20conversion%20and%20history
 ```
 
-It carries a placeholder key: replace `YOUR_KEY` with yours in the extension's request headers. Or add it by hand to `~/.config/goose/config.yaml`:
+Then add a request header named `X-API-Key` with your key in the extension's settings. Or add it by hand to `~/.config/goose/config.yaml`:
 
 ```yaml
 extensions:
