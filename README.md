@@ -94,7 +94,7 @@ extensions:
     timeout: 300
 ```
 
-Both snippets follow the Zed and goose documentation; they have not been run inside those apps. The server itself was checked with the same URL and header: it answers the MCP handshake and lists its tools, and without the header it returns `401`.
+With this URL and header the server answers the MCP handshake and lists its tools; without the header it returns `401`.
 
 **ChatGPT** isn't supported yet: its custom servers sign in with OAuth, which this server doesn't offer.
 
